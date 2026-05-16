@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waste Pollution Management</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+        }
+
+        /* Navigation Bar */
+
+        nav{
+            background:#0b6e4f;
+            padding:18px;
+            text-align:center;
+            position:sticky;
+            top:0;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 25px;
+            font-size:18px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:yellow;
+        }
+
+        /* Home Section */
+
+        .home{
+            background:linear-gradient(rgba(0,0,0,0.6),
+            rgba(0,0,0,0.6)),
+            url('https://images.unsplash.com/photo-1497436072909-60f360e1d4b1');
+            background-size:cover;
+            background-position:center;
+            color:white;
+            text-align:center;
+            padding:120px 10%;
+        }
+
+        .home h1{
+            font-size:55px;
+            margin-bottom:25px;
+        }
+
+        .home p{
+            font-size:21px;
+            line-height:2;
+            max-width:900px;
+            margin:auto;
+            margin-bottom:20px;
+        }
+
+        /* About Section */
+
+        .about{
+            padding:80px 10%;
+            background:white;
+        }
+
+        .about h2{
+            text-align:center;
+            color:#0b6e4f;
+            font-size:40px;
+            margin-bottom:30px;
+        }
+
+        .about p{
+            font-size:19px;
+            line-height:2;
+            margin-bottom:20px;
+            text-align:justify;
+        }
+
+        /* Importance Section */
+
+        .importance{
+            padding:80px 10%;
+            background:#e8f5e9;
+        }
+
+        .importance h2{
+            text-align:center;
+            color:#0b6e4f;
+            font-size:40px;
+            margin-bottom:40px;
+        }
+
+        .box-container{
+            display:flex;
+            flex-wrap:wrap;
+            gap:25px;
+        }
+
+        .box{
+            flex:1;
+            min-width:250px;
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 0 12px rgba(0,0,0,0.1);
+        }
+
+        .box h3{
+            color:#0b6e4f;
+            margin-bottom:15px;
+            font-size:24px;
+        }
+
+        .box p{
+            font-size:18px;
+            line-height:1.8;
+        }
+
+        /* Contact Section */
+
+        .contact{
+            padding:80px 10%;
+            background:linear-gradient(to right, #0b6e4f, #138a63);
+            color:white;
+            text-align:center;
+        }
+
+        .contact h2{
+            font-size:42px;
+            margin-bottom:25px;
+            color:yellow;
+        }
+
+        .contact p{
+            font-size:20px;
+            line-height:2;
+            margin-bottom:15px;
+        }
+
+        .contact-info{
+            max-width:750px;
+            margin:auto;
+            background:rgba(255,255,255,0.12);
+            padding:40px;
+            border-radius:15px;
+            box-shadow:0 0 15px rgba(0,0,0,0.3);
+        }
+
+        .contact-info p strong{
+            color:#ffe066;
+        }
+
+        .contact-info:hover{
+            transform:scale(1.02);
+            transition:0.4s;
+        }
+
+        /* Footer */
+
+        footer{
+            background:#063d2d;
+            color:white;
+            text-align:center;
+            padding:20px;
+            font-size:18px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#importance">Importance</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home Section -->
+
+    <section class="home" id="home">
+
+        <h1>Waste Pollution Management</h1>
+
+        <p>
+            Waste pollution is one of the biggest environmental problems in
+            the modern world. Every day, tons of garbage such as plastics,
+            chemicals, paper, and food waste are thrown into rivers, oceans,
+            streets, and open areas. Improper disposal of waste damages the
+            environment and creates unhealthy living conditions for people
+            and animals.
+        </p>
+
+        <p>
+            Proper waste management helps keep our environment clean, safe,
+            and healthy. By reducing waste, recycling materials, and
+            spreading awareness, communities can work together to reduce
+            pollution and protect natural resources for future generations.
+        </p>
+
+    </section>
+
+    <!-- About Section -->
+
+    <section class="about" id="about">
+
+        <h2>About Waste Pollution</h2>
+
+        <p>
+            Waste pollution occurs when waste materials are not properly
+            collected, separated, treated, or disposed of. Plastic pollution
+            is one of the most dangerous forms of waste pollution because
+            plastic remains in the environment for many years and harms
+            wildlife, marine life, and human health.
+        </p>
+
+        <p>
+            Air pollution can also occur when garbage is burned openly,
+            releasing harmful gases into the atmosphere. Water pollution
+            happens when waste is dumped into rivers and lakes, affecting
+            drinking water and aquatic life.
+        </p>
+
+        <p>
+            Waste management includes collecting waste, recycling reusable
+            materials, composting biodegradable waste, and safely disposing
+            harmful substances. Everyone has a responsibility to keep the
+            environment clean by using dustbins, avoiding littering, and
+            reducing the use of plastic products.
+        </p>
+
+    </section>
+<!-- Importance Section -->
+
+<!-- Importance Section -->
+
+<section class="importance" id="importance">
+
+    <h2>Importance of Waste Management</h2>
+
+    <div class="box-container">
+
+        <div class="box">
+
+            <h3>Helpful for Environment</h3>
+
+            <p>
+                Proper waste management helps keep the environment clean and
+                reduces pollution in rivers, forests, and oceans.
+            </p>
+
+        </div>
+
+        <div class="box">
+
+            <h3>Helpful for Human Health</h3>
+
+            <p>
+                Clean surroundings reduce diseases and create a safer and
+                healthier place for people to live.
+            </p>
+
+        </div>
+
+        <div class="box">
+
+            <h3>Helpful for Wildlife</h3>
+
+            <p>
+                Reducing plastic and harmful waste protects animals and
+                marine life from injury and death.
+            </p>
+
+        </div>
+
+        <div class="box">
+
+            <h3>Helpful for Future Generations</h3>
+
+            <p>
+                Recycling and reducing waste help save natural resources for
+                future generations and create a sustainable world.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="importance" id="importance">
+
+    <h2>Types of Waste Pollution</h2>
+
+    <div class="box-container">
+
+        <div class="box">
+
+            <h3>Plastic Waste</h3>
+
+            <p>
+                Plastic waste is one of the most harmful types of pollution.
+                Plastic bags, bottles, and containers take many years to
+                decompose and can harm animals and marine life.
+            </p>
+
+        </div>
+
+        <div class="box">
+
+            <h3>Industrial Waste</h3>
+
+            <p>
+                Industrial waste comes from factories and industries. It may
+                contain harmful chemicals that pollute rivers, soil, and air
+                if not properly treated.
+            </p>
+
+        </div>
+
+        <div class="box">
+
+            <h3>Household Waste</h3>
+
+            <p>
+                Household waste includes food scraps, paper, plastic, and
+                other garbage produced in homes. Proper disposal helps keep
+                communities clean and healthy.
+            </p>
+
+        </div>
+
+        <div class="box">
+
+            <h3>Medical Waste</h3>
+
+            <p>
+                Medical waste includes used masks, syringes, medicines, and
+                hospital waste. Improper disposal can spread diseases and
+                harm public health.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+            <div class="box">
+
+                <h3>Saves Resources</h3>
+
+                <p>
+                    Recycling and reusing materials reduce the need for raw
+                    resources and help conserve energy and water.
+                </p>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <div class="contact-info">
+
+            <p>
+                If you would like to learn more about waste pollution
+                management or join environmental awareness activities,
+                please contact us.
+            </p>
+
+            <p><strong>Email:</strong> 201.00532.19.0019@education.gov.bt</p>
+
+            <p><strong>Phone:</strong> +975 77 42 06 83</p>
+
+            <p><strong>Location:</strong> Thimphu, Bhutan</p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 Waste Pollution Awareness Project</p>
+
+    </footer>
+
+</body>
+</html>
